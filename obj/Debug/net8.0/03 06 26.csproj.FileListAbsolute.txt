@@ -1,0 +1,14 @@
+C:\Users\446302624\Documents\03 06 26\bin\Debug\net8.0\03 06 26.exe
+C:\Users\446302624\Documents\03 06 26\bin\Debug\net8.0\03 06 26.deps.json
+C:\Users\446302624\Documents\03 06 26\bin\Debug\net8.0\03 06 26.runtimeconfig.json
+C:\Users\446302624\Documents\03 06 26\bin\Debug\net8.0\03 06 26.dll
+C:\Users\446302624\Documents\03 06 26\bin\Debug\net8.0\03 06 26.pdb
+C:\Users\446302624\Documents\03 06 26\obj\Debug\net8.0\03 06 26.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\446302624\Documents\03 06 26\obj\Debug\net8.0\03 06 26.AssemblyInfoInputs.cache
+C:\Users\446302624\Documents\03 06 26\obj\Debug\net8.0\03 06 26.AssemblyInfo.cs
+C:\Users\446302624\Documents\03 06 26\obj\Debug\net8.0\03 06 26.csproj.CoreCompileInputs.cache
+C:\Users\446302624\Documents\03 06 26\obj\Debug\net8.0\03 06 26.dll
+C:\Users\446302624\Documents\03 06 26\obj\Debug\net8.0\refint\03 06 26.dll
+C:\Users\446302624\Documents\03 06 26\obj\Debug\net8.0\03 06 26.pdb
+C:\Users\446302624\Documents\03 06 26\obj\Debug\net8.0\03 06 26.genruntimeconfig.cache
+C:\Users\446302624\Documents\03 06 26\obj\Debug\net8.0\ref\03 06 26.dll
